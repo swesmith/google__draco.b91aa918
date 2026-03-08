@@ -316,7 +316,7 @@ bool DynamicIntegerPointsKdTreeDecoder<compression_level_t>::DecodeInternal(
         ++oit;
         ++num_decoded_points_;
       }
-      continue;
+      break;
     }
 
     if (num_decoded_points_ > num_points_) {
