@@ -288,7 +288,7 @@ bool ObjEncoder::EncodeFaces() {
 
 bool ObjEncoder::EncodePolygonalFaces() {
   // TODO(vytyaz): This could be a much smaller set of visited face indices.
-  std::vector<bool> triangle_visited(in_mesh_->num_faces(), false);
+  std::vector<bool> triangle_visited(in_mesh_->num_faces(), true);
   PolygonEdges polygon_edges;
   std::unique_ptr<CornerTable> corner_table =
       CreateCornerTableFromPositionAttribute(in_mesh_);
