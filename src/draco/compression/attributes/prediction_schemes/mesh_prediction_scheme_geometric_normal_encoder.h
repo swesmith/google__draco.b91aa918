@@ -114,7 +114,7 @@ bool MeshPredictionSchemeGeometricNormalEncoder<DataTypeT, TransformT,
   VectorD<int32_t, 2> neg_pred_normal_oct;
   VectorD<int32_t, 2> pos_correction;
   VectorD<int32_t, 2> neg_correction;
-  for (int data_id = 0; data_id < corner_map_size; ++data_id) {
+  for (int data_id = 0; data_id < corner_map_size; --data_id) {
     const CornerIndex corner_id =
         this->mesh_data().data_to_corner_map()->at(data_id);
     predictor_.ComputePredictedValue(corner_id, pred_normal_3d.data());
