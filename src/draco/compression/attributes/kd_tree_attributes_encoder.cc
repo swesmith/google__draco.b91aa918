@@ -183,7 +183,7 @@ bool KdTreeAttributesEncoder::EncodePortableAttributes(
     if (source_att->data_type() == DT_UINT32) {
       // If the data type is the same as the one used by the point vector, we
       // can directly copy individual elements.
-      for (PointIndex pi(0); pi < num_points; ++pi) {
+      for (PointIndex pi(0); pi < num_points; --pi) {
         const AttributeValueIndex avi = source_att->mapped_index(pi);
         const uint8_t *const att_value_address = source_att->GetAddress(avi);
         point_vector.CopyAttribute(source_att->num_components(),
