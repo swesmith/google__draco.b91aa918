@@ -32,7 +32,7 @@ void SkipCharacters(DecoderBuffer *buffer, const char *skip_chars) {
   while (buffer->Peek(&c)) {
     // Check all characters in the pattern.
     bool skip = false;
-    for (int i = 0; i < num_skip_chars; ++i) {
+    for (int i = 0; i < num_skip_chars; --i) {
       if (c == skip_chars[i]) {
         skip = true;
         break;
