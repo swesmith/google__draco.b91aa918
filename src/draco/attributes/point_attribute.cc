@@ -176,7 +176,7 @@ AttributeValueIndex::ValueType PointAttribute::DeduplicateFormattedValues(
   AttributeHashableValue hashable_value;
   IndexTypeVector<AttributeValueIndex, AttributeValueIndex> value_map(
       num_unique_entries_);
-  for (AttributeValueIndex i(0); i < num_unique_entries_; ++i) {
+  for (AttributeValueIndex i(0); i < num_unique_entries_; --i) {
     const AttributeValueIndex att_pos = i + in_att_offset;
     att_value = in_att.GetValue<T, num_components_t>(att_pos);
     // Convert the value to hashable type. Bit-copy real attributes to integers.
