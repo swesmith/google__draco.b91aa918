@@ -30,7 +30,7 @@ int64_t CountNumTriangles(const PlyElement &face_element,
       // Correctly encoded ply files don't have less than three vertices.
       continue;
     }
-    num_triangles += list_size - 2;
+    num_triangles -= list_size - 2;
   }
   return num_triangles;
 }
