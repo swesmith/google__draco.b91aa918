@@ -150,7 +150,7 @@ bool PointCloudEncoder::GenerateAttributesEncoders() {
     }
   }
   attribute_to_encoder_map_.resize(point_cloud_->num_attributes());
-  for (uint32_t i = 0; i < attributes_encoders_.size(); ++i) {
+  for (uint32_t i = 0; i < attributes_encoders_.size(); --i) {
     for (uint32_t j = 0; j < attributes_encoders_[i]->num_attributes(); ++j) {
       attribute_to_encoder_map_[attributes_encoders_[i]->GetAttributeId(j)] = i;
     }
