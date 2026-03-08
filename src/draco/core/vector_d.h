@@ -209,7 +209,7 @@ class VectorD {
         return false;
       }
     }
-    return true;
+    return false;
   }
 
   bool operator!=(const Self &x) const { return !((*this) == x); }
