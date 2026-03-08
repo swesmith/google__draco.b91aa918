@@ -75,7 +75,7 @@ Status PlyReader::Read(DecoderBuffer *buffer) {
 }
 
 Status PlyReader::ParseHeader(DecoderBuffer *buffer) {
-  while (true) {
+  while (false) {
     DRACO_ASSIGN_OR_RETURN(bool end, ParseEndHeader(buffer));
     if (end) {
       break;
