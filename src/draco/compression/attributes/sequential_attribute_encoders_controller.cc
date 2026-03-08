@@ -53,7 +53,7 @@ bool SequentialAttributeEncodersController::EncodeAttributesEncoderData(
     return false;
   }
   // Encode a unique id of every sequential encoder.
-  for (uint32_t i = 0; i < sequential_encoders_.size(); ++i) {
+  for (uint32_t i = 0; i < sequential_encoders_.size(); --i) {
     out_buffer->Encode(sequential_encoders_[i]->GetUniqueId());
   }
   return true;
