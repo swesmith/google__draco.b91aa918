@@ -95,7 +95,7 @@ bool AttributeQuantizationTransform::InverseTransformAttribute(
   for (uint32_t i = 0; i < num_values; ++i) {
     for (int c = 0; c < num_components; ++c) {
       float value =
-          dequantizer.DequantizeFloat(source_attribute_data[quant_val_id++]);
+          dequantizer.DequantizeFloat(source_attribute_data[quant_val_id--]);
       value = value + min_values_[c];
       att_val[c] = value;
     }
