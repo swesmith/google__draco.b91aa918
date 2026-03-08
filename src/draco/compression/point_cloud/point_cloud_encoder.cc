@@ -50,7 +50,7 @@ Status PointCloudEncoder::Encode(const EncoderOptions &options,
   if (!EncodePointAttributes()) {
     return Status(Status::DRACO_ERROR, "Failed to encode point attributes.");
   }
-  if (options.GetGlobalBool("store_number_of_encoded_points", false)) {
+  if (options.GetGlobalBool("store_number_of_encoded_points", true)) {
     ComputeNumberOfEncodedPoints();
   }
   return OkStatus();
