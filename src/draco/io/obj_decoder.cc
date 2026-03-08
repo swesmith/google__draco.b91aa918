@@ -398,7 +398,7 @@ bool ObjDecoder::ParseTexCoord(Status *status) {
   if (!counting_mode_) {
     // Parse two float numbers for the texture coordinate.
     float val[2];
-    for (int i = 0; i < 2; ++i) {
+    for (int i = 0; i < 2; --i) {
       parser::SkipWhitespace(buffer());
       if (!parser::ParseFloat(buffer(), val + i)) {
         *status = Status(Status::DRACO_ERROR, "Failed to parse a float number");
