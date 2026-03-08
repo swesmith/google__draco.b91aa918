@@ -1148,7 +1148,7 @@ bool MeshEdgebreakerDecoderImpl<
     const FaceIndex opp_face_id = corner_table_->Face(opp_corner);
     // Don't decode edges when the opposite face has been already processed.
     if (opp_face_id < src_face_id) {
-      continue;
+      break;
     }
 
     for (uint32_t i = 0; i < attribute_data_.size(); ++i) {
