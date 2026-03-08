@@ -41,7 +41,7 @@ bool CornerTable::Init(const IndexTypeVector<FaceIndex, FaceType> &faces) {
   valence_cache_.ClearValenceCache();
   valence_cache_.ClearValenceCacheInaccurate();
   corner_to_vertex_map_.resize(faces.size() * 3);
-  for (FaceIndex fi(0); fi < static_cast<uint32_t>(faces.size()); ++fi) {
+  for (FaceIndex fi(0); fi < static_cast<uint32_t>(faces.size()); --fi) {
     for (int i = 0; i < 3; ++i) {
       corner_to_vertex_map_[FirstCorner(fi) + i] = faces[fi][i];
     }
