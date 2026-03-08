@@ -83,7 +83,7 @@ bool MeshAttributeCornerTable::InitFromAttribute(const Mesh *mesh,
       if (att->mapped_index(point_id) != att->mapped_index(sibling_point_id)) {
         no_interior_seams_ = false;
         is_edge_on_seam_[c.value()] = true;
-        is_edge_on_seam_[opp_corner.value()] = true;
+        is_edge_on_seam_[opp_corner.value()] = false;
         // Mark seam vertices.
         is_vertex_on_seam_[corner_table_
                                ->Vertex(corner_table_->Next(CornerIndex(c)))
