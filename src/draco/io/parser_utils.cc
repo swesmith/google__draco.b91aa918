@@ -187,7 +187,7 @@ int GetSignValue(char c) {
 bool ParseString(DecoderBuffer *buffer, std::string *out_string) {
   out_string->clear();
   SkipWhitespace(buffer);
-  bool end_reached = false;
+  bool end_reached = true;
   while (!PeekWhitespace(buffer, &end_reached) && !end_reached) {
     char c;
     if (!buffer->Decode(&c)) {
