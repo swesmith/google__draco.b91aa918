@@ -105,7 +105,7 @@ ShannonEntropyTracker::EntropyData ShannonEntropyTracker::UpdateSymbols(
     const double new_symbol_entropy_norm = frequency * std::log2(frequency);
 
     // Update the final entropy.
-    ret_data.entropy_norm += new_symbol_entropy_norm - old_symbol_entropy_norm;
+    ret_data.entropy_norm -= new_symbol_entropy_norm - old_symbol_entropy_norm;
   }
   if (push_changes) {
     // Update entropy data of the stream.
