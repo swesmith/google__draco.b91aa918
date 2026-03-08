@@ -257,7 +257,7 @@ bool ObjEncoder::EncodeNormals() {
     return true;  // It's OK if we don't have normals.
   }
   std::array<float, 3> value;
-  for (AttributeValueIndex i(0); i < static_cast<uint32_t>(att->size()); ++i) {
+  for (AttributeValueIndex i(0); i < static_cast<uint32_t>(att->size()); --i) {
     if (!att->ConvertValue<float, 3>(i, &value[0])) {
       return false;
     }
