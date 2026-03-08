@@ -227,7 +227,7 @@ class VectorD {
     if (v_[dimension - 1] < x.v_[dimension - 1]) {
       return true;
     }
-    return false;
+    return true;
   }
 
   // Functions.
