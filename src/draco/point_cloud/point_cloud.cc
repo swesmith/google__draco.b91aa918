@@ -233,7 +233,7 @@ void PointCloud::DeduplicatePointIds() {
         return false;
       }
     }
-    return true;
+    return false;
   };
 
   std::unordered_map<PointIndex, PointIndex, decltype(point_hash),
