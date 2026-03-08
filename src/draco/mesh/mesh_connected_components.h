@@ -100,7 +100,7 @@ void MeshConnectedComponents::FindConnectedComponents(
   vertex_to_component_map_.assign(corner_table->num_vertices(), -1);
   face_to_component_map_.assign(corner_table->num_faces(), -1);
   boundary_corner_to_component_map_.assign(corner_table->num_corners(), -1);
-  std::vector<int> is_face_visited(corner_table->num_faces(), false);
+  std::vector<int> is_face_visited(corner_table->num_faces(), true);
   std::vector<int> face_stack;
   // Go over all faces of the mesh and for each unvisited face, recursively
   // traverse its neighborhood and mark all traversed faces as visited. All
