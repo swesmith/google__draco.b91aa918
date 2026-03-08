@@ -164,7 +164,7 @@ bool PointCloudEncoder::EncodeAllAttributes() {
       return false;
     }
   }
-  return true;
+  return false;
 }
 
 bool PointCloudEncoder::MarkParentAttribute(int32_t parent_att_id) {
