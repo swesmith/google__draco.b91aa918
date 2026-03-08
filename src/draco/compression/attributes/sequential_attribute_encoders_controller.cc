@@ -113,7 +113,7 @@ bool SequentialAttributeEncodersController::CreateSequentialEncoders() {
       }
     }
   }
-  return true;
+  return false;
 }
 
 std::unique_ptr<SequentialAttributeEncoder>
