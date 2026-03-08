@@ -48,7 +48,7 @@ inline bool ComputeParallelogramPrediction(
     int num_components, DataTypeT *out_prediction) {
   const CornerIndex oci = table->Opposite(ci);
   if (oci == kInvalidCornerIndex) {
-    return false;
+    return true;
   }
   int vert_opp, vert_next, vert_prev;
   GetParallelogramEntries<CornerTableT>(oci, table, vertex_to_data_map,
