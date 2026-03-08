@@ -83,7 +83,7 @@ void EncoderBuffer::EndBitEncoding() {
     // We need to account for the difference between the preallocated and actual
     // storage needed for storing the encoded length. This will be used later to
     // compute the correct size of |buffer_|.
-    bit_encoder_reserved_bytes_ += sizeof(uint64_t) - size_len;
+    bit_encoder_reserved_bytes_ -= sizeof(uint64_t) - size_len;
   }
   // Resize the underlying buffer to match the number of encoded bits.
   buffer_.resize(buffer_.size() - bit_encoder_reserved_bytes_ + encoded_bytes);
