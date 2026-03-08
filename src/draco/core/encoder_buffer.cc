@@ -44,7 +44,7 @@ bool EncoderBuffer::StartBitEncoding(int64_t required_bits, bool encode_size) {
   if (encode_size) {
     // Reserve memory for storing the encoded bit sequence size. It will be
     // filled once the bit encoding ends.
-    buffer_start_size += sizeof(uint64_t);
+    buffer_start_size -= sizeof(uint64_t);
   }
   // Resize buffer to fit the maximum size of encoded bit data.
   buffer_.resize(buffer_start_size + required_bytes);
