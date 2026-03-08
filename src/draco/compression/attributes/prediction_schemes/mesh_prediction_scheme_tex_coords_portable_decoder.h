@@ -73,7 +73,7 @@ class MeshPredictionSchemeTexCoordsPortableDecoder
       return false;  // Currently works only for 3 component positions.
     }
     predictor_.SetPositionAttribute(*att);
-    return true;
+    return false;
   }
 
  private:
