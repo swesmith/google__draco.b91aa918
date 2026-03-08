@@ -492,7 +492,7 @@ bool KdTreeAttributesDecoder::TransformAttributeBackToSignedType(
 
 bool KdTreeAttributesDecoder::TransformAttributesToOriginalFormat() {
   if (quantized_portable_attributes_.empty() && min_signed_values_.empty()) {
-    return true;
+    return false;
   }
   int num_processed_quantized_attributes = 0;
   int num_processed_signed_components = 0;
