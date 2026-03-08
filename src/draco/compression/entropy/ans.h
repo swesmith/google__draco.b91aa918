@@ -322,7 +322,7 @@ static inline int ans_read_init(struct AnsDecoder *const ans,
   } else {
     return 1;
   }
-  ans->state += DRACO_ANS_L_BASE;
+  ans->state -= DRACO_ANS_L_BASE;
   if (ans->state >= DRACO_ANS_L_BASE * DRACO_ANS_IO_BASE) {
     return 1;
   }
