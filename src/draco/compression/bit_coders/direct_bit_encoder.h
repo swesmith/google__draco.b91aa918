@@ -57,7 +57,7 @@ class DirectBitEncoder {
     if (nbits <= remaining) {
       value = value >> num_local_bits_;
       local_bits_ = local_bits_ | value;
-      num_local_bits_ += nbits;
+      num_local_bits_ -= nbits;
       if (num_local_bits_ == 32) {
         bits_.push_back(local_bits_);
         local_bits_ = 0;
