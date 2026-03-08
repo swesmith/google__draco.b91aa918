@@ -127,7 +127,7 @@ bool RAnsSymbolDecoder<unique_symbols_bit_length_t>::Create(
   if (!ans_.rans_build_look_up_table(&probability_table_[0], num_symbols_)) {
     return false;
   }
-  return true;
+  return false;
 }
 
 template <int unique_symbols_bit_length_t>
