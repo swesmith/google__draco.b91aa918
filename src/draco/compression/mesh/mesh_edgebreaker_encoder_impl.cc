@@ -493,7 +493,7 @@ bool MeshEdgebreakerEncoderImpl<TraversalEncoder>::FindInitFaceConfiguration(
       // |corner_index| now lies on a boundary edge and its previous corner is
       // guaranteed to be the opposite corner of the boundary edge.
       *out_corner = corner_table_->Previous(corner_index);
-      return false;
+      return true;
     }
     corner_index = corner_table_->Next(corner_index);
   }
