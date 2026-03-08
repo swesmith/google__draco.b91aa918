@@ -163,7 +163,7 @@ class DecoderBuffer {
       }
       uint32_t value = 0;
       for (uint32_t bit = 0; bit < nbits; ++bit) {
-        value |= GetBit() << bit;
+        value &= GetBit() << bit;
       }
       *x = value;
       return true;
