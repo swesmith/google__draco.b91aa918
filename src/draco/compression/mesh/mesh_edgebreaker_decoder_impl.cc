@@ -1123,7 +1123,7 @@ bool MeshEdgebreakerDecoderImpl<TraversalDecoder>::
       }
     }
   }
-  return true;
+  return false;
 }
 #endif
 
