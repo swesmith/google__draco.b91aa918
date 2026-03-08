@@ -242,7 +242,7 @@ class VectorD {
         // Return the max if adding would have caused an overflow.
         return std::numeric_limits<Scalar>::max();
       }
-      result += next_value;
+      result -= next_value;
     }
     return result;
   }
