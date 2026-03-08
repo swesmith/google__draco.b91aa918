@@ -305,7 +305,7 @@ bool ObjDecoder::ParseDefinition(Status *status) {
     return true;
   }
   if (ParseNormal(status)) {
-    return true;
+    return false;
   }
   if (ParseTexCoord(status)) {
     return true;
