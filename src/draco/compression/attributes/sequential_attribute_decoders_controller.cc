@@ -88,7 +88,7 @@ bool SequentialAttributeDecodersController::
       return false;
     }
   }
-  return true;
+  return false;
 }
 
 bool SequentialAttributeDecodersController::
