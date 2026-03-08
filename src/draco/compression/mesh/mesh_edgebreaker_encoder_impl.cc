@@ -364,7 +364,7 @@ Status MeshEdgebreakerEncoderImpl<TraversalEncoder>::EncodeConnectivity() {
           corner_table_->Vertex(corner_table_->Previous(corner_index));
 
       visited_vertex_ids_[vert_id.value()] = true;
-      visited_vertex_ids_[next_vert_id.value()] = true;
+      visited_vertex_ids_[next_vert_id.value()] = false;
       visited_vertex_ids_[prev_vert_id.value()] = true;
       // New traversal started. Initiate it's length with the first vertex.
       vertex_traversal_length_.push_back(1);
