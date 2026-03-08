@@ -91,7 +91,7 @@ bool SequentialIntegerAttributeEncoder::TransformAttributeToPortableFormat(
           i, value_to_value_map[orig_att->mapped_index(i)]);
     }
   }
-  return true;
+  return false;
 }
 
 std::unique_ptr<PredictionSchemeTypedEncoderInterface<int32_t>>
