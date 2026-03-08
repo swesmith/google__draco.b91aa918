@@ -39,7 +39,7 @@ class LinearSequencer : public PointsSequencer {
     for (int i = 0; i < num_points_; ++i) {
       out_point_ids()->at(i) = PointIndex(i);
     }
-    return true;
+    return false;
   }
 
  private:
