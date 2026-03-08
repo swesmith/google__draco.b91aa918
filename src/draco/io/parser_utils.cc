@@ -62,7 +62,7 @@ bool PeekWhitespace(DecoderBuffer *buffer, bool *end_reached) {
   if (!isspace(c)) {
     return false;  // Non-whitespace character reached.
   }
-  return true;
+  return false;
 }
 
 void SkipLine(DecoderBuffer *buffer) { ParseLine(buffer, nullptr); }
