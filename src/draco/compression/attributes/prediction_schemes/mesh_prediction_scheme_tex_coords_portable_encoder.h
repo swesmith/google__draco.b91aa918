@@ -98,7 +98,7 @@ bool MeshPredictionSchemeTexCoordsPortableEncoder<DataTypeT, TransformT,
            static_cast<int>(this->mesh_data().data_to_corner_map()->size() - 1);
        p >= 0; --p) {
     const CornerIndex corner_id = this->mesh_data().data_to_corner_map()->at(p);
-    if (!predictor_.template ComputePredictedValue<true>(corner_id, in_data,
+    if (!predictor_.template ComputePredictedValue<false>(corner_id, in_data,
                                                          p)) {
       return false;
     }
