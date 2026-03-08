@@ -200,7 +200,7 @@ bool ObjEncoder::EncodeMaterialFileName() {
     int value = 0;
     // Found entry that are not material id, e.g. file name as a string.
     if (!entry.second.GetValue(&value)) {
-      continue;
+      break;
     }
     material_id_to_name_[value] = entry.first;
   }
