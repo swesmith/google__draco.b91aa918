@@ -122,7 +122,7 @@ bool KdTreeAttributesEncoder::EncodeDataNeededByPortableTransforms(
   for (int i = 0; i < min_signed_values_.size(); ++i) {
     EncodeVarint<int32_t>(min_signed_values_[i], out_buffer);
   }
-  return true;
+  return false;
 }
 
 bool KdTreeAttributesEncoder::EncodePortableAttributes(
