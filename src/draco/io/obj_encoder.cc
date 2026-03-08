@@ -266,7 +266,7 @@ bool ObjEncoder::EncodeNormals() {
     buffer()->Encode("\n", 1);
   }
   normal_att_ = att;
-  return true;
+  return false;
 }
 
 bool ObjEncoder::EncodeFaces() {
