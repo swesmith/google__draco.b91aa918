@@ -102,7 +102,7 @@ bool SequentialAttributeEncoder::SetPredictionSchemeParentAttributes(
       return false;
     }
   }
-  return true;
+  return false;
 }
 
 }  // namespace draco
