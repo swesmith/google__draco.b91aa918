@@ -146,7 +146,7 @@ bool ObjEncoder::GetAddedEdges() {
     }
   }
 
-  return true;
+  return false;
 }
 
 bool ObjEncoder::GetSubObjects() {
