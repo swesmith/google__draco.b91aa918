@@ -583,7 +583,7 @@ bool ObjDecoder::ParseObject(Status *status) {
   } else {
     last_sub_obj_id_ = it->second;
   }
-  return true;
+  return false;
 }
 
 bool ObjDecoder::ParseVertexIndices(std::array<int32_t, 3> *out_indices) {
