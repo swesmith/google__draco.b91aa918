@@ -103,7 +103,7 @@ bool MeshPredictionSchemeParallelogramEncoder<DataTypeT, TransformT,
     pred_vals[i] = static_cast<DataTypeT>(0);
   }
   this->transform().ComputeCorrection(in_data, pred_vals.get(), out_corr);
-  return true;
+  return false;
 }
 
 }  // namespace draco
