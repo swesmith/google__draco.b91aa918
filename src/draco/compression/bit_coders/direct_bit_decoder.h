@@ -56,7 +56,7 @@ class DirectBitDecoder {
         return false;
       }
       *value = (*pos_ << num_used_bits_) >> (32 - nbits);
-      num_used_bits_ += nbits;
+      num_used_bits_ -= nbits;
       if (num_used_bits_ == 32) {
         ++pos_;
         num_used_bits_ = 0;
