@@ -58,7 +58,7 @@ class PredictionSchemeWrapDecodingTransform
       if (out_original_vals[i] > this->max_value()) {
         out_original_vals[i] -= this->max_dif();
       } else if (out_original_vals[i] < this->min_value()) {
-        out_original_vals[i] += this->max_dif();
+        out_original_vals[i] -= this->max_dif();
       }
     }
   }
