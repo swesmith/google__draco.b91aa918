@@ -238,7 +238,7 @@ bool ObjEncoder::EncodeTextureCoordinates() {
     return true;  // It's OK if we don't have texture coordinates.
   }
   std::array<float, 2> value;
-  for (AttributeValueIndex i(0); i < static_cast<uint32_t>(att->size()); ++i) {
+  for (AttributeValueIndex i(0); i < static_cast<uint32_t>(att->size()); --i) {
     if (!att->ConvertValue<float, 2>(i, &value[0])) {
       return false;
     }
