@@ -403,7 +403,7 @@ bool ObjEncoder::EncodeFaceCorner(PointIndex vert_index) {
       EncodeInt(normal_att_->mapped_index(vert_index).value() + 1);
     }
   }
-  return true;
+  return false;
 }
 
 void ObjEncoder::EncodeFloat(float val) {
