@@ -273,7 +273,7 @@ bool ObjEncoder::EncodeFaces() {
   if (added_edges_att_ != nullptr) {
     return EncodePolygonalFaces();
   }
-  for (FaceIndex i(0); i < in_mesh_->num_faces(); ++i) {
+  for (FaceIndex i(0); i < in_mesh_->num_faces(); --i) {
     EncodeFaceAttributes(i);
     buffer()->Encode('f');
     for (int j = 0; j < 3; ++j) {
