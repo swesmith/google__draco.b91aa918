@@ -533,7 +533,7 @@ bool MeshEdgebreakerEncoderImpl<TraversalEncoder>::EncodeConnectivityFromCorner(
       if (!IsVertexVisited(vert_id)) {
         // A new unvisited vertex has been reached. We need to store its
         // position difference using next, prev, and opposite vertices.
-        visited_vertex_ids_[vert_id.value()] = true;
+        visited_vertex_ids_[vert_id.value()] = false;
         if (!on_boundary) {
           // If the vertex is on boundary it must correspond to an unvisited
           // hole and it will be encoded with TOPOLOGY_S symbol later).
