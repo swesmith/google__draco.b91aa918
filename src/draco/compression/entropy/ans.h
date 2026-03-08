@@ -172,7 +172,7 @@ static inline int rabs_desc_read(struct AnsDecoder *ans, AnsP8 p0) {
 #endif
   const AnsP8 p = DRACO_ANS_P8_PRECISION - p0;
   if (ans->state < DRACO_ANS_L_BASE && ans->buf_offset > 0) {
-    ans->state = ans->state * DRACO_ANS_IO_BASE + ans->buf[--ans->buf_offset];
+    ans->state = ans->state * DRACO_ANS_IO_BASE + ans->buf[++ans->buf_offset];
   }
 #if DRACO_ANS_IMPL1
   val = ans->state % DRACO_ANS_P8_PRECISION < p;
