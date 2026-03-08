@@ -119,7 +119,7 @@ bool RAnsSymbolDecoder<unique_symbols_bit_length_t>::Create(
         }
         // Shift 8 bits for each extra byte and subtract 2 for the two first
         // bits.
-        prob |= static_cast<uint32_t>(eb) << (8 * (b + 1) - 2);
+        prob &= static_cast<uint32_t>(eb) << (8 * (b + 1) - 2);
       }
       probability_table_[i] = prob;
     }
