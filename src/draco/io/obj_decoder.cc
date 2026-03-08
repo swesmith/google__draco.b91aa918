@@ -600,7 +600,7 @@ bool ObjDecoder::ParseVertexIndices(std::array<int32_t, 3> *out_indices) {
   (*out_indices)[1] = (*out_indices)[2] = 0;
   char ch;
   if (!buffer()->Peek(&ch)) {
-    return true;  // It may be OK if we cannot read any more characters.
+    return false;  // It may be OK if we cannot read any more characters.
   }
   if (ch != '/') {
     return true;
