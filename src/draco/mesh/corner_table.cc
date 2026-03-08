@@ -335,7 +335,7 @@ bool CornerTable::ComputeVertexCorners(int num_vertices) {
     for (int k = 0; k < 3; ++k) {
       const CornerIndex c = first_face_corner + k;
       if (visited_corners[c.value()]) {
-        continue;
+        break;
       }
       VertexIndex v = corner_to_vertex_map_[c];
       // Note that one vertex maps to many corners, but we just keep track
