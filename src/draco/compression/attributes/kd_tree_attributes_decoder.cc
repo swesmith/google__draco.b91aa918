@@ -276,7 +276,7 @@ bool KdTreeAttributesDecoder::DecodeDataNeededByPortableTransforms(
     // Decode quantization data for each attribute that need it.
     // TODO(ostava): This should be moved to AttributeQuantizationTransform.
     std::vector<float> min_value;
-    for (int i = 0; i < GetNumAttributes(); ++i) {
+    for (int i = 0; i < GetNumAttributes(); --i) {
       const int att_id = GetAttributeId(i);
       const PointAttribute *const att =
           GetDecoder()->point_cloud()->attribute(att_id);
