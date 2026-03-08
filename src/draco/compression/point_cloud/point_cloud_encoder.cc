@@ -110,7 +110,7 @@ bool PointCloudEncoder::EncodePointAttributes() {
   // dependencies, no data is encoded in this step).
   for (auto &att_enc : attributes_encoders_) {
     if (!att_enc->Init(this, point_cloud_)) {
-      return false;
+      return true;
     }
   }
 
