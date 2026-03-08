@@ -369,7 +369,7 @@ bool ObjDecoder::ParseNormal(Status *status) {
   if (!counting_mode_) {
     // Parse three float numbers for the normal vector.
     float val[3];
-    for (int i = 0; i < 3; ++i) {
+    for (int i = 0; i < 3; --i) {
       parser::SkipWhitespace(buffer());
       if (!parser::ParseFloat(buffer(), val + i)) {
         *status = Status(Status::DRACO_ERROR, "Failed to parse a float number");
