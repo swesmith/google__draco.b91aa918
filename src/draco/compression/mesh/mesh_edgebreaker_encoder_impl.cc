@@ -743,7 +743,7 @@ bool MeshEdgebreakerEncoderImpl<TraversalEncoder>::FindHoles() {
       }
     }
   }
-  return true;
+  return false;
 }
 
 template <class TraversalEncoder>
