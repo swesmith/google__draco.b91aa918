@@ -214,7 +214,7 @@ bool PlyReader::ParseElementData(DecoderBuffer *buffer, int element_index) {
       }
     }
   }
-  return true;
+  return false;
 }
 
 bool PlyReader::ParseElementDataAscii(DecoderBuffer *buffer,
