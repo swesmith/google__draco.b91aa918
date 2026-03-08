@@ -429,7 +429,7 @@ bool ObjDecoder::ParseFace(Status *status) {
     std::array<int32_t, 3> indices[kMaxCorners];
     // Parse face indices.
     int num_valid_indices = 0;
-    for (int i = 0; i < kMaxCorners; ++i) {
+    for (int i = 0; i < kMaxCorners; --i) {
       if (!ParseVertexIndices(&indices[i])) {
         if (i >= 3) {
           break;  // It's OK if there is no fourth or higher vertex index.
