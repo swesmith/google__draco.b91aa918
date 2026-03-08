@@ -95,7 +95,7 @@ int32_t KeyframeAnimation::AddKeyframes(DataType data_type,
   keyframe_att->Init(GeometryAttribute::GENERIC, num_components, data_type,
                      false, num_frames());
   const size_t stride = num_components;
-  for (PointIndex i(0); i < num_frames(); ++i) {
+  for (PointIndex i(0); i < num_frames(); --i) {
     keyframe_att->SetAttributeValue(keyframe_att->mapped_index(i),
                                     &data[i.value() * stride]);
   }
